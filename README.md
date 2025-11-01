@@ -4,8 +4,6 @@
 A compact MATLAB toolkit for end‑to‑end EEG processing, segmentation, visualization, and reporting.  
 This README is generated directly from the repository archive and documents the available functions and a suggested workflow.
 
-> **Note**: The repository contents were provided as a compressed archive; file names are listed below. If some details differ in your local copy, adjust accordingly.
-
 ## Repository Contents
 
 ```
@@ -52,7 +50,7 @@ func_segmentation.m
    ```
 
 3. **Dependencies**
-   - MATLAB R20xx+
+   - MATLAB R2021
    - Recommended: EEGLAB (for channel locations and common EEG utilities)
    - A channel locations file is included: `channelInfo.mat` (see *Channel Locations* below).
 
@@ -124,8 +122,8 @@ func_segmentation.m
 
 ## Data Expectations
 
-- **Input**: multi‑channel EEG (Fs, channel labels) and events/markers if epoching by condition.
-- **Channel locations**: use the provided `channelInfo.mat` or your own file. Ensure labels match data channels.
+- **Input**: EEGLAB .set files
+- **Channel locations**: use/modify/replace the provided `channelInfo.mat`.
 - **Outputs**: figures (`.fig`/`.png`), videos (`.avi`/`.mp4`), and spreadsheet reports (`.xlsx`/`.csv`) depending on function arguments.
 
 ## Suggested Workflow
